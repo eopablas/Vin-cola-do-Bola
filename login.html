@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <title>Login — Vinícola do Bola</title>
+    <link rel="icon" type="image" href="img/vinhoicon.ico">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url("img/FundoSite.jpg") no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.back-icon {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            font-size: 26px;
+            color: #fff;
+            text-decoration: none;
+            padding: 6px 12px;
+            border-radius: 12px;
+            background: rgba(255,255,255,0.12);
+            backdrop-filter: blur(6px);
+            transition: .25s;
+        }
+
+        .back-icon:hover {
+            background: rgba(255,255,255,0.22);
+            transform: scale(1.05);
+        }
+
+.login-box {
+    width: 380px;
+    padding: 35px;
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 20px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.login-box h2 {
+    font-family: "Dancing Script", cursive;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #fff;
+    border-radius: 10px;
+    font-size: 16px;
+    backdrop-filter: blur(3px);
+}
+
+.login-box input::placeholder {
+    color: #ddd;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    background: #8A0303;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.login-box button:hover {
+    background: #b50000;
+    transform: scale(1.05);
+}
+
+.login-box a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #ddd;
+    text-decoration: none;
+}
+
+.login-box a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+
+<body>
+
+<a href="index.html" class="back-icon">←</a>
+
+<div class="login-box">
+    <h2>Vinícola do Bola</h2>
+
+    <input type="text" placeholder="Email">
+    <input type="password" placeholder="Senha">
+
+    <button>Entrar</button>
+
+    <a href="#">Criar uma conta</a>
+</div>
+
+</body>
+</html>
